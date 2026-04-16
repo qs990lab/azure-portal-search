@@ -1,0 +1,55 @@
+Azure主要サービスの公式略称
+アイデンティティ・アクセス管理
+略称	正式名称	説明
+Entra ID	Microsoft Entra ID	     クラウドベースのID・アクセス管理
+AAD	Azure Active Directory	              Entra IDの旧名称（現在は使用非推奨）
+RBAC	Role-Based Access Control	     ロールベースのアクセス制御
+ABAC	Attribute-Based Access Control	     属性ベースのアクセス制御
+PIM	Privileged Identity Management	     特権アクセス管理
+MI	Managed Identity                     マネージドID
+MSI	Managed Service Identity（旧名称）   マネージドIDの旧名称（現在は使用非推奨）
+SAMI	System-Assigned Managed Identity     システム割り当てマネージドID
+UAMI	User-Assigned Managed Identity	     ユーザー割り当てマネージドID
+RG      Resource Group			     リソースグループ
+コンピュート
+略称	正式名称
+VM	Virtual Machine
+VMSS	Virtual Machine Scale Set
+AKS	Azure Kubernetes Service
+App Service	App Service（略称なし）
+Logic Apps	Azure Logic Apps（略称なし）
+Functions	Azure Functions
+Container Instances	Azure Container Instances（ACI）
+ストレージ
+略称	正式名称
+Storage Account	Azure Storage Account
+Blob	Azure Blob Storage
+Queue	Azure Queue Storage
+Table	Azure Table Storage
+Files	Azure Files
+データベース
+略称	正式名称
+SQL DB	Azure SQL Database
+SQL MI	Azure SQL Managed Instance
+Cosmos DB	Azure Cosmos DB
+Database for PostgreSQL	Azure Database for PostgreSQL
+Database for MySQL	Azure Database for MySQL
+ネットワーク
+略称	正式名称
+VNet	Virtual Network
+NSG	Network Security Group
+NIC	Network Interface Card
+LB	Load Balancer
+AppGW	Application Gateway
+ExpressRoute	ExpressRoute（略称なし）
+VPN Gateway	VPN Gateway
+その他主要サービス
+略称	正式名称
+AzDevOps	Azure DevOps
+ACR	Azure Container Registry
+KeyVault	Azure Key Vault
+Monitor	Azure Monitor
+Log Analytics	Log Analytics Workspace
+AppInsights	Application Insights
+
+注意: 公式ドキュメントでは略称を明示的に定義していないサービスが多いため、上記は一般的に使用されている略称です。正式には「Azure [サービス名]」と呼ぶのが最も正確です。

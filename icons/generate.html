@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<body>
+<script>
+function drawIcon(size) {
+  const c = document.createElement('canvas');
+  c.width = c.height = size;
+  const ctx = c.getContext('2d');
+  const r = size * 0.156; // 角丸
+
+  // 背景
+  ctx.beginPath();
+  ctx.roundRect(0, 0, size, size, r);
+  ctx.fillStyle = '#0078d4';
+  ctx.fill();
+
+  // 虫眼鏡
+  const cx = size * 0.41, cy = size * 0.41, radius = size * 0.22, lw = size * 0.09;
+  ctx.beginPath();
+  ctx.arc(cx, cy, radius, 0, Math.PI * 2);
+  ctx.strokeStyle = '#fff';
+  ctx.lineWidth = lw;
+  ctx.stroke();
+
+  ctx.beginPath();
+  ctx.moveTo(cx + radius * 0.7, cy + radius * 0.7);
+  ctx.lineTo(size * 0.82, size * 0.82);
+  ctx.strokeStyle = '#fff';
+  ctx.lineWidth = lw;
+  ctx.lineCap = 'round';
+  ctx.stroke();
+
+  // "JP" テキスト
+  ctx.fillStyle = '#50e6ff';
+  ctx.font = `bold ${size * 0.2}px "Segoe UI", sans-serif`;
+  ctx.textAlign = 'center';
+  ctx.fillText('JP', size * 0.5, size * 0.95);
+
+  return c;
+}
+
+[16, 48, 128].forEach(size => {
+  const canvas = drawIcon(size);
+  const a = document.createElement('a');
+  a.download = `icon${size}.png`;
+  a.href = canvas.toDataURL('image/png');
+  a.textContent = `Download icon${size}.png`;
+  a.style.display = 'block';
+  document.body.appendChild(a);
+  document.body.appendChild(canvas);
+});
+</script>
+</body>
+</html>
