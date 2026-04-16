@@ -1,5 +1,5 @@
 (() => {
-  let panel, list, activeIdx = -1, searchInput = null;
+  let panel, list, searchInput = null;
 
   // --- パネル構築 ---
   function buildPanel() {
@@ -53,7 +53,6 @@
       s.ja.includes(q)
     ).slice(0, 5);
 
-    activeIdx = -1;
     list.innerHTML = results.map((s, i) => `
       <div class="az-hint-item" data-idx="${i}" data-keyword="${s.keyword}">
         <div class="az-hint-item-label">
@@ -81,27 +80,6 @@
     searchInput.dispatchEvent(new KeyboardEvent('keyup',  { key: 'Enter', keyCode: 13, bubbles: true }));
   }
 
-  // --- キーボード操作 ---
-  function onKeydown(e) {
-    const items = list.querySelectorAll('.az-hint-item');
-    if (!items.length) return;
-    if (e.key === 'ArrowDown') {
-      e.preventDefault();
-      activeIdx = (activeIdx + 1) % items.length;
-    } else if (e.key === 'ArrowUp') {
-      e.preventDefault();
-      activeIdx = (activeIdx - 1 + items.length) % items.length;
-    } else if (e.key === 'Enter' && activeIdx >= 0) {
-      e.preventDefault();
-      applyKeyword(items[activeIdx].dataset.keyword);
-      return;
-    } else if (e.key === 'Escape') {
-      panel.style.display = 'none';
-      return;
-    } else { return; }
-    items.forEach((el, i) => el.classList.toggle('active', i === activeIdx));
-  }
-
   // --- 検索ボックス検出 ---
   function attachToSearchInput(input) {
     if (searchInput === input) return;
@@ -115,7 +93,6 @@
       panel.style.display = '';
       search(input.value);
     });
-    input.addEventListener('keydown', onKeydown);
   }
 
   function findSearchInput() {
