@@ -21,11 +21,14 @@
 |------|----------|-----------|----------------------|------|
 | VM | Virtual Machines | 仮想マシン | `仮想マシン` | 仮想マシン |
 | VMSS | Virtual Machine Scale Sets | 仮想マシン スケール セット | `スケール セット` | 仮想マシンスケールセット |
+| - | Azure Managed Disk | マネージド ディスク | `ディスク` | VMに接続するブロックストレージ |
 | AKS | Azure Kubernetes Service | Azure Kubernetes Service | `Kubernetes` | コンテナオーケストレーション |
 | ACI | Azure Container Instances | コンテナー インスタンス | `コンテナー インスタンス` | コンテナインスタンス |
 | - | App Service | App Service | `App Service` | Webアプリホスティング |
 | - | Azure Functions | 関数アプリ | `関数アプリ` | サーバーレス関数 |
 | - | Azure Logic Apps | ロジック アプリ | `Logic apps` | ワークフロー自動化 |
+| - | Azure Automation | Azure Automation | `Automation アカウント` | Runbook・スケジュール実行・構成管理 |
+| - | Azure Cloud Shell | Azure Cloud Shell | - ※ポータル上部のアイコンから起動 | ブラウザ上で動作するBash/PowerShellシェル環境 |
 
 ## ストレージ
 
@@ -43,6 +46,7 @@
 |------|----------|-----------|----------------------|------|
 | SQL DB | Azure SQL Database | Azure SQL データベース | `SQL データベース` | マネージドSQL DB |
 | SQL MI | Azure SQL Managed Instance | Azure SQL Managed Instance | `SQL マネージド インスタンス` | SQL マネージドインスタンス |
+| - | Active Geo-Replication | アクティブ geo レプリケーション | - ※SQL Database配下の「レプリカ」メニュー内 | SQL Databaseを別リージョンに非同期レプリケート |
 | Cosmos DB | Azure Cosmos DB | Azure Cosmos DB | `Cosmos DB` | グローバル分散NoSQL DB |
 | - | Azure Database for PostgreSQL | Azure Database for PostgreSQL | `PostgreSQL` | マネージドPostgreSQL |
 | - | Azure Database for MySQL | Azure Database for MySQL | `MySQL` | マネージドMySQL |
@@ -53,11 +57,36 @@
 |------|----------|-----------|----------------------|------|
 | VNet | Virtual Network | 仮想ネットワーク | `仮想ネットワーク` | 仮想ネットワーク |
 | NSG | Network Security Group | ネットワーク セキュリティ グループ | `ネットワーク セキュリティ グループ` | ネットワークセキュリティグループ |
+| ASG | Application Security Group | アプリケーション セキュリティ グループ | `アプリケーション セキュリティ グループ` | アプリの役割でVMをグループ化するNSGの補助機能 |
 | NIC | Network Interface | ネットワーク インターフェイス | `ネットワーク インターフェイス` | ネットワークインターフェース |
 | LB | Load Balancer | ロード バランサー | `ロード バランサー` | 負荷分散 |
 | AppGW | Application Gateway | アプリケーション ゲートウェイ | `Application gateways` | L7負荷分散・WAF |
+| - | Azure Traffic Manager | Azure Traffic Manager | `Traffic Manager プロファイル` | DNSベースのグローバルトラフィック負荷分散 |
+| - | Azure Bastion | Azure Bastion | `Bastion` | ブラウザ経由でVMにセキュアアクセスするPaaSサービス |
+| PE | Azure Private Endpoint | プライベート エンドポイント | `プライベート エンドポイント` | VNet内プライベートIPでAzureサービスにアクセス |
+| - | Azure Private Link | Azure Private Link | `Private Link` | Private Endpointの基盤サービス |
+| - | VNet Peering |仮想ネットワーク ピアリング | `ピアリング` ※VNet配下のメニュー内 | VNet同士をAzureバックボーン経由で接続 |
+| UDR | User Defined Route | ユーザー定義ルート | `ルート テーブル` | カスタムルーティング設定（Route Table） |
 | - | ExpressRoute | ExpressRoute | `ExpressRoute` | 専用線接続 |
 | - | VPN Gateway | VPN ゲートウェイ | `Virtual network gateways` | VPN接続 |
+
+## インフラ管理・ガバナンス
+
+| 略称 | 英語名称 | 日本語名称 | ポータル検索キーワード | 説明 |
+|------|----------|-----------|----------------------|------|
+| ARM | Azure Resource Manager | Azure Resource Manager | - ※すべてのAzure操作の基盤、直接検索不要 | Azureのデプロイ・管理サービス |
+| - | Azure Bicep | Azure Bicep | - ※ARM テンプレートのDSL、CLIで使用 | ARMテンプレートを簡潔に記述するDSL |
+| - | Azure Policy | Azure Policy | `ポリシー` | リソースのコンプライアンス評価・強制・修復 |
+| MG | Management Group | 管理グループ | `管理グループ` | サブスクリプションを階層管理する単位 |
+
+## コスト管理・請求
+
+| 略称 | 英語名称 | 日本語名称 | ポータル検索キーワード | 説明 |
+|------|----------|-----------|----------------------|------|
+| - | Microsoft Cost Management + Billing | コストの管理と請求 | `コスト管理` | コスト分析・請求管理の統合ポータル |
+| - | Cost Analysis | コスト分析 | `コスト分析` | コストの可視化・分析ツール |
+| - | Budgets | 予算 | `予算` ※Cost Management + Billing 配下 | 支出しきい値の設定・アラート |
+| - | Azure Advisor (Cost) | Azure Advisor（コスト最適化） | `Advisor` | コスト最適化の推奨事項 |
 
 ## その他主要サービス
 

@@ -19,7 +19,9 @@ AKS	Azure Kubernetes Service
 App Service	App Service（略称なし）
 Logic Apps	Azure Logic Apps（略称なし）
 Functions	Azure Functions
-Container Instances	Azure Container Instances（ACI）
+ACI	Azure Container Instances
+Automation	Azure Automation
+Cloud Shell	Azure Cloud Shell（略称なし）
 ストレージ
 略称	正式名称
 Storage Account	Azure Storage Account
@@ -34,6 +36,7 @@ SQL MI	Azure SQL Managed Instance
 Cosmos DB	Azure Cosmos DB
 Database for PostgreSQL	Azure Database for PostgreSQL
 Database for MySQL	Azure Database for MySQL
+Active Geo-Replication	Active Geo-Replication（略称なし）
 ネットワーク
 略称	正式名称
 VNet	Virtual Network
@@ -43,6 +46,13 @@ LB	Load Balancer
 AppGW	Application Gateway
 ExpressRoute	ExpressRoute（略称なし）
 VPN Gateway	VPN Gateway
+ASG	Application Security Group
+Traffic Manager	Azure Traffic Manager（略称なし）
+Bastion	Azure Bastion（略称なし）
+PE	Azure Private Endpoint
+Private Link	Azure Private Link（略称なし）
+VNet Peering	Virtual Network Peering（略称なし）
+UDR	User Defined Route
 その他主要サービス
 略称	正式名称
 AzDevOps	Azure DevOps
@@ -51,5 +61,9 @@ KeyVault	Azure Key Vault
 Monitor	Azure Monitor
 Log Analytics	Log Analytics Workspace
 AppInsights	Application Insights
+ARM	Azure Resource Manager
+Bicep	Azure Bicep（略称なし）
+Policy	Azure Policy（略称なし）
+MG	Management Group
 
 注意: 公式ドキュメントでは略称を明示的に定義していないサービスが多いため、上記は一般的に使用されている略称です。正式には「Azure [サービス名]」と呼ぶのが最も正確です。
