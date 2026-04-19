@@ -1,9 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
-  <!-- 背景 -->
-  <rect width="128" height="128" rx="20" fill="#0078d4"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <!-- 背景：Azureブルー -->
+  <rect width="128" height="128" rx="16" fill="#0078D4"/>
+
+  <!-- Az テキスト -->
+  <text x="12" y="72" font-family="Arial, sans-serif" font-weight="bold" font-size="52" fill="white">Az</text>
+
   <!-- 虫眼鏡 -->
-  <circle cx="52" cy="52" r="26" fill="none" stroke="#fff" stroke-width="10"/>
-  <line x1="70" y1="70" x2="96" y2="96" stroke="#fff" stroke-width="10" stroke-linecap="round"/>
-  <!-- JAラベル -->
-  <text x="64" y="118" text-anchor="middle" font-family="Segoe UI,sans-serif" font-size="22" font-weight="bold" fill="#50e6ff">JP</text>
+  <circle cx="88" cy="80" r="18" fill="none" stroke="#50E6FF" stroke-width="7"/>
+  <line x1="101" y1="93" x2="116" y2="108" stroke="#50E6FF" stroke-width="7" stroke-linecap="round"/>
+
+  <!-- JP -->
+  <text x="14" y="118" font-family="Arial, sans-serif" font-weight="bold" font-size="20" fill="#50E6FF">JP</text>
 </svg>
