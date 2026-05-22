@@ -88,16 +88,69 @@
 | - | Budgets | 予算 | `予算` ※Cost Management + Billing 配下 | 支出しきい値の設定・アラート |
 | - | Azure Advisor (Cost) | Azure Advisor（コスト最適化） | `Advisor` | コスト最適化の推奨事項 |
 
-## その他主要サービス
+## AI・機械学習
+
+| 略称 | 英語名称 | 日本語名称 | ポータル検索キーワード | 説明 |
+|------|----------|-----------|----------------------|------|
+| - | Microsoft Foundry | Microsoft Foundry | `AI Foundry` | 旧 Azure AI Studio → Azure AI Foundry → Microsoft Foundry（統合AIプラットフォーム） |
+| AOAI | Azure OpenAI Service | Azure OpenAI Service | `Azure OpenAI` | GPT/DALL-E等のモデルホスティング |
+| - | Azure AI Search | Azure AI Search | `AI Search` | 旧 Cognitive Search。AI統合の全文検索・ベクトル検索 |
+| - | Azure AI Services | Azure AI サービス | `AI services` | 旧 Cognitive Services。Vision/Speech/Language等のAI API群 |
+| - | Azure Machine Learning | Azure Machine Learning | `Machine Learning` | MLモデルの学習・デプロイ・管理 |
+
+## コンテナー
+
+| 略称 | 英語名称 | 日本語名称 | ポータル検索キーワード | 説明 |
+|------|----------|-----------|----------------------|------|
+| ACA | Azure Container Apps | コンテナー アプリ | `コンテナー アプリ` | サーバーレスコンテナ実行環境（AKSより軽量） |
+
+## ネットワーク・セキュリティ（追加分）
+
+| 略称 | 英語名称 | 日本語名称 | ポータル検索キーワード | 説明 |
+|------|----------|-----------|----------------------|------|
+| AFD | Azure Front Door | Azure Front Door | `Front Door` | グローバルL7ロードバランサー + CDN |
+| - | Azure Firewall | Azure Firewall | `ファイアウォール` | クラウドネイティブネットワークファイアウォール |
+| WAF | Web Application Firewall | Web アプリケーション ファイアウォール | `WAF` | AppGW/Front Door上のWebアプリ保護 |
+| - | Azure DDoS Protection | Azure DDoS Protection | `DDoS` | DDoS攻撃からの保護 |
+| - | Azure DNS | Azure DNS | `DNS ゾーン` | DNSホスティング |
+
+## 統合・API
+
+| 略称 | 英語名称 | 日本語名称 | ポータル検索キーワード | 説明 |
+|------|----------|-----------|----------------------|------|
+| APIM | Azure API Management | API Management | `API Management` | APIゲートウェイ・開発者ポータル |
+| - | Azure Service Bus | Service Bus | `Service Bus` | エンタープライズメッセージブローカー |
+| - | Azure Event Hubs | Event Hubs | `Event Hubs` | ビッグデータストリーミング取り込み |
+| - | Azure Event Grid | Event Grid | `Event Grid` | イベントルーティングサービス |
+
+## セキュリティ・コンプライアンス
+
+| 略称 | 英語名称 | 日本語名称 | ポータル検索キーワード | 説明 |
+|------|----------|-----------|----------------------|------|
+| MDfC | Microsoft Defender for Cloud | Microsoft Defender for Cloud | `Defender` | 旧 Azure Security Center。クラウドセキュリティ態勢管理 |
+| - | Microsoft Sentinel | Microsoft Sentinel | `Sentinel` | 旧 Azure Sentinel。クラウドネイティブSIEM/SOAR |
+
+## DevOps・開発者ツール
 
 | 略称 | 英語名称 | 日本語名称 | ポータル検索キーワード | 説明 |
 |------|----------|-----------|----------------------|------|
 | AzDevOps | Azure DevOps | Azure DevOps | `DevOps` ※別ポータル(dev.azure.com) | 開発プロセス管理 |
 | ACR | Azure Container Registry | コンテナー レジストリ | `Container registries` | コンテナイメージ管理 |
-| KeyVault | Azure Key Vault | キー コンテナー | `キー コンテナー` | シークレット・鍵管理 |
+| - | Azure Static Web Apps | Static Web Apps | `Static Web Apps` | 静的Webアプリ + サーバーレスAPI |
+
+## 監視・運用
+
+| 略称 | 英語名称 | 日本語名称 | ポータル検索キーワード | 説明 |
+|------|----------|-----------|----------------------|------|
 | - | Azure Monitor | Azure Monitor | `監視` | 監視・アラート |
 | - | Log Analytics Workspace | Log Analytics ワークスペース | `Log Analytics` | ログ分析 |
 | AppInsights | Application Insights | Application Insights | `Application Insights` | アプリケーション性能監視 |
+
+## セキュリティ・シークレット管理
+
+| 略称 | 英語名称 | 日本語名称 | ポータル検索キーワード | 説明 |
+|------|----------|-----------|----------------------|------|
+| KeyVault | Azure Key Vault | キー コンテナー | `キー コンテナー` | シークレット・鍵・証明書管理 |
 
 > **注意:**
 > - ポータル検索キーワードはAzureポータル（日本語設定）で実際に検索確認済みです。

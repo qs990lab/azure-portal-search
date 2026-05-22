@@ -44,11 +44,36 @@ const AZURE_SERVICES = [
   { abbr: null,       en: "Microsoft Cost Management + Billing", ja: "コストの管理と請求",                    keyword: "コスト管理" },
   { abbr: null,       en: "Cost Analysis",                       ja: "コスト分析",                            keyword: "コスト分析" },
   { abbr: null,       en: "Budgets",                             ja: "予算",                                  keyword: "予算" },
-  // その他
+  // AI・機械学習
+  { abbr: null,       en: "Microsoft Foundry",                   ja: "Microsoft Foundry",                     keyword: "AI Foundry" },
+  { abbr: "AOAI",     en: "Azure OpenAI Service",                ja: "Azure OpenAI Service",                  keyword: "Azure OpenAI" },
+  { abbr: null,       en: "Azure AI Search",                     ja: "Azure AI Search",                       keyword: "AI Search" },
+  { abbr: null,       en: "Azure AI Services",                   ja: "Azure AI サービス",                     keyword: "AI services" },
+  { abbr: null,       en: "Azure Machine Learning",              ja: "Azure Machine Learning",                keyword: "Machine Learning" },
+  // コンテナー
+  { abbr: "ACA",      en: "Azure Container Apps",                ja: "コンテナー アプリ",                     keyword: "コンテナー アプリ" },
+  // ネットワーク・セキュリティ（追加）
+  { abbr: "AFD",      en: "Azure Front Door",                    ja: "Azure Front Door",                      keyword: "Front Door" },
+  { abbr: null,       en: "Azure Firewall",                      ja: "Azure Firewall",                        keyword: "ファイアウォール" },
+  { abbr: "WAF",      en: "Web Application Firewall",            ja: "Web アプリケーション ファイアウォール",  keyword: "WAF" },
+  { abbr: null,       en: "Azure DDoS Protection",               ja: "Azure DDoS Protection",                 keyword: "DDoS" },
+  { abbr: null,       en: "Azure DNS",                           ja: "Azure DNS",                             keyword: "DNS ゾーン" },
+  // 統合・API
+  { abbr: "APIM",     en: "Azure API Management",                ja: "API Management",                        keyword: "API Management" },
+  { abbr: null,       en: "Azure Service Bus",                   ja: "Service Bus",                           keyword: "Service Bus" },
+  { abbr: null,       en: "Azure Event Hubs",                    ja: "Event Hubs",                            keyword: "Event Hubs" },
+  { abbr: null,       en: "Azure Event Grid",                    ja: "Event Grid",                            keyword: "Event Grid" },
+  // セキュリティ・コンプライアンス
+  { abbr: "MDfC",     en: "Microsoft Defender for Cloud",        ja: "Microsoft Defender for Cloud",           keyword: "Defender" },
+  { abbr: null,       en: "Microsoft Sentinel",                  ja: "Microsoft Sentinel",                    keyword: "Sentinel" },
+  // DevOps・開発者ツール
   { abbr: "AzDevOps", en: "Azure DevOps",                        ja: "Azure DevOps",                          keyword: "DevOps" },
   { abbr: "ACR",      en: "Azure Container Registry",            ja: "コンテナー レジストリ",                  keyword: "Container registries" },
-  { abbr: "KeyVault", en: "Azure Key Vault",                     ja: "キー コンテナー",                       keyword: "キー コンテナー" },
+  { abbr: null,       en: "Azure Static Web Apps",               ja: "Static Web Apps",                       keyword: "Static Web Apps" },
+  // 監視・運用
   { abbr: null,       en: "Azure Monitor",                       ja: "Azure Monitor",                         keyword: "監視" },
   { abbr: null,       en: "Log Analytics Workspace",             ja: "Log Analytics ワークスペース",           keyword: "Log Analytics" },
   { abbr: "AppInsights", en: "Application Insights",             ja: "Application Insights",                  keyword: "Application Insights" },
+  // セキュリティ・シークレット管理
+  { abbr: "KeyVault", en: "Azure Key Vault",                     ja: "キー コンテナー",                       keyword: "キー コンテナー" },
 ];
