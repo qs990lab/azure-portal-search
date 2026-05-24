@@ -13,7 +13,7 @@ Azure Portal の検索ボックスで英語・略称を入力すると、日本�
 
 ### Chrome Web Store
 
-（公開後にURLを追記）
+[ポータル検索ヒント for Azure](https://chromewebstore.google.com/detail/hhlgjnhgofjijnklpdonhiekbbkmblel)
 
 ### 開発版（ローカル）
 

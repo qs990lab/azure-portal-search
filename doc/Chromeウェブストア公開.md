@@ -1,6 +1,6 @@
 # Chrome ウェブストア公開手順
 
-拡張機能「Azure Portal 検索ヒント」を Chrome ウェブストアに公開するための手順。
+拡張機能「ポータル検索ヒント for Azure」を Chrome ウェブストアに公開するための手順。
 
 ---
 
@@ -21,7 +21,7 @@
 
 ```bash
 bash deploy.sh
-# → azure-portal-hint-0.0.1.zip が生成される
+# → azure-portal-hint-1.0.0.zip が生成される
 ```
 
 ---
@@ -43,7 +43,7 @@ bash deploy.sh
 
 | 項目 | 内容 |
 |---|---|
-| 名前 | Azure Portal 検索ヒント |
+| 名前 | ポータル検索ヒント for Azure |
 | 説明（短） | Azure Portal の検索ボックスに英語・略称を入力すると、対応する日本語キーワードの候補を表示します。VM、AKS、VNet など主要サービスに対応。 |
 | 説明（詳細） | 下記「ストア説明文（案）」を参照 |
 | スクリーンショット | 1280×800 または 640×400 px の PNG/JPEG（最低1枚必須） |
@@ -85,7 +85,7 @@ Storage Account → ストレージ アカウント
 portal.azure.com のみで動作します。他のサイトへのアクセスは一切行いません。
 ユーザーデータの収集・送信は行いません。
 
-Used with permission from Microsoft.
+※ 本拡張機能はMicrosoftの公式製品ではありません。Azure はMicrosoft Corporationの商標です。
 ```
 
 ### プライバシータブ
@@ -97,17 +97,9 @@ Used with permission from Microsoft.
 | リモートコードの使用 | なし |
 | データ収集 | なし（ユーザーデータを収集・送信しない） |
 
-### 配布タブ（限定公開の設定）
+### 配布タブ
 
-**公開設定（Visibility）** で以下を選択：
-
-- **「非公開（Private）」** → 指定したテスターのみインストール可能
-  - ダッシュボードのアカウント設定で「信頼できるテスター」のメールアドレスを登録する
-  - Google グループを追加することも可能
-- または **「限定公開（Unlisted）」** → URL を知っている人だけがインストール可能（ストア検索には表示されない）
-
-> 最初は **Unlisted（限定公開）** が手軽。URL を共有するだけで使ってもらえる。  
-> 特定メンバーだけに絞りたい場合は **Private（非公開）** を選ぶ。
+**公開設定（Visibility）** → **「Public（公開）」** を選択。
 
 **地域配布** は「すべての地域」のままでよい。
 
@@ -127,9 +119,8 @@ Used with permission from Microsoft.
 
 ## 6. 審査通過後
 
-- **Unlisted** の場合：ストアの URL（`https://chromewebstore.google.com/detail/...`）を共有すればインストール可能
-- **Private** の場合：登録した信頼できるテスターのみがインストール可能
-- 後から **Public（公開）** に変更することもできる（再審査なし）
+- ストアURL: `https://chromewebstore.google.com/detail/hhlgjnhgofjijnklpdonhiekbbkmblel`
+- 審査通過後、ストア検索に表示されインストール可能になる
 
 ---
 
