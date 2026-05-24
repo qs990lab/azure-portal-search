@@ -1,8 +1,9 @@
 {
   "manifest_version": 3,
-  "name": "Azure Portal 検索ヒント",
-  "version": "0.0.1",
+  "name": "ポータル検索ヒント for Azure",
+  "version": "1.0.0",
   "description": "Azure Portal の検索ボックスに英語・略称を入力すると、対応する日本語キーワードの候補を表示します。VM、AKS、VNet など主要サービスに対応。",
+  "homepage_url": "https://github.com/qs990lab/azure-portal-search",
   "icons": {
     "16":  "icons/icon16.png",
     "48":  "icons/icon48.png",

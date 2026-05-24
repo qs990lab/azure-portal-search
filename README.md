@@ -1,4 +1,4 @@
-# Azure Portal 検索ヒント
+# ポータル検索ヒント for Azure
 
 Azure Portal の検索ボックスで英語・略称を入力すると、日本語ポータル検索キーワードを提案する Chrome 拡張機能。
 
@@ -11,33 +11,34 @@ Azure Portal の検索ボックスで英語・略称を入力すると、日本�
 
 ## インストール
 
+### Chrome Web Store
+
+（公開後にURLを追記）
+
 ### 開発版（ローカル）
 
 1. `chrome://extensions/` を開く
 2. 右上「デベロッパーモード」を ON
 3. 「パッケージ化されていない拡張機能を読み込む」→ `extension/` フォルダを選択
 
-### zip からインストール
-
-```bash
-zip -r azure-portal-hint.zip extension/
-```
-
-作成した zip を Chrome Web Store または社内配布で展開。
-
 ## フォルダ構成
 
 ```
-extension/          # Chrome拡張本体（これをzipしてリリース）
+extension/          # Chrome拡張本体
 ├── manifest.json
 ├── content.js
 ├── data.js
 ├── style.css
 └── icons/
+assets/             # ストア用画像・アイコン素材
 doc/                # 仕様・キーワード定義
-icons/              # SVG・アイコン生成ツール
+deploy.sh           # zip作成スクリプト
 ```
 
 ## 対応サービス
 
 `doc/keyword.md` 参照。VM / AKS / VNet / KeyVault / Cosmos DB など主要サービスを網羅。
+
+## ライセンス
+
+※ 本拡張機能は Microsoft の公式製品ではありません。Azure は Microsoft Corporation の商標です。
