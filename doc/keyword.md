@@ -152,6 +152,57 @@
 |------|----------|-----------|----------------------|------|
 | KeyVault | Azure Key Vault | キー コンテナー | `キー コンテナー` | シークレット・鍵・証明書管理 |
 
+## サブスクリプション・リソース管理
+
+| 略称 | 英語名称 | 日本語名称 | ポータル検索キーワード | 説明 |
+|------|----------|-----------|----------------------|------|
+| - | Subscription | サブスクリプション | `サブスクリプション` | Azureサブスクリプション管理 |
+
+## バックアップ・復旧
+
+| 略称 | 英語名称 | 日本語名称 | ポータル検索キーワード | 説明 |
+|------|----------|-----------|----------------------|------|
+| - | Recovery Services Vault | Recovery Services コンテナー | `Recovery Services コンテナー` | バックアップ・復旧用コンテナー |
+| - | Azure Backup | Azure Backup | `バックアップ センター` | バックアップ管理の統合ビュー |
+| ASR | Azure Site Recovery | Azure Site Recovery | `Site Recovery` | ディザスターリカバリー |
+
+## ネットワーク（追加）
+
+| 略称 | 英語名称 | 日本語名称 | ポータル検索キーワード | 説明 |
+|------|----------|-----------|----------------------|------|
+| - | NAT Gateway | NAT ゲートウェイ | `NAT ゲートウェイ` | アウトバウンドNAT |
+| - | Public IP Address | パブリック IP アドレス | `パブリック IP アドレス` | パブリックIPリソース |
+| - | Network Watcher | Network Watcher | `Network Watcher` | ネットワーク診断・監視ツール |
+| vWAN | Azure Virtual WAN | Azure Virtual WAN | `Virtual WAN` | グローバルトランジットネットワーク |
+
+## データ・分析
+
+| 略称 | 英語名称 | 日本語名称 | ポータル検索キーワード | 説明 |
+|------|----------|-----------|----------------------|------|
+| ADF | Azure Data Factory | Azure Data Factory | `データ ファクトリ` | データ統合・ETL/ELTパイプライン |
+| - | Microsoft Purview | Microsoft Purview | `Purview` | データガバナンス・カタログ |
+| - | Azure Synapse Analytics | Azure Synapse Analytics | `Synapse` | 統合分析サービス |
+| - | Azure Databricks | Azure Databricks | `Databricks` | Sparkベースの分析プラットフォーム |
+| - | Azure Stream Analytics | Azure Stream Analytics | `Stream Analytics` | リアルタイムストリーム処理 |
+
+## キャッシュ・メッセージング（追加）
+
+| 略称 | 英語名称 | 日本語名称 | ポータル検索キーワード | 説明 |
+|------|----------|-----------|----------------------|------|
+| - | Azure Cache for Redis | Azure Cache for Redis | `Redis` | インメモリキャッシュ |
+| - | Azure SignalR Service | Azure SignalR Service | `SignalR` | リアルタイムWeb通信 |
+| - | Notification Hubs | Notification Hubs | `Notification Hubs` | モバイルプッシュ通知 |
+
+## その他よく使うサービス
+
+| 略称 | 英語名称 | 日本語名称 | ポータル検索キーワード | 説明 |
+|------|----------|-----------|----------------------|------|
+| - | Activity Log | アクティビティ ログ | `アクティビティ ログ` | リソース操作の監査ログ |
+| - | Availability Set | 可用性セット | `可用性セット` | VM冗長配置グループ |
+| - | Azure Arc | Azure Arc | `Arc` | ハイブリッド・マルチクラウド管理 |
+| - | Azure Migrate | Azure Migrate | `Azure Migrate` | 移行アセスメント・実行ツール |
+| - | Azure Advisor | Azure Advisor | `Advisor` | コスト最適化・セキュリティ推奨事項 |
+
 > **注意:**
 > - ポータル検索キーワードはAzureポータル（日本語設定）で実際に検索確認済みです。
 > - サービスによって日本語で検索できるもの（例: `仮想マシン`）と英語でしか検索できないもの（例: `Application gateways`）が混在しています。

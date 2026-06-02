@@ -76,4 +76,35 @@ const AZURE_SERVICES = [
   { abbr: "AppInsights", en: "Application Insights",             ja: "Application Insights",                  keyword: "Application Insights" },
   // セキュリティ・シークレット管理
   { abbr: "KeyVault", en: "Azure Key Vault",                     ja: "キー コンテナー",                       keyword: "キー コンテナー" },
+  // サブスクリプション・リソース管理
+  { abbr: null,       en: "Subscription",                        ja: "サブスクリプション",                    keyword: "サブスクリプション" },
+  // コスト管理（追加）
+  { abbr: null,       en: "Azure Advisor",                       ja: "Azure Advisor",                         keyword: "Advisor" },
+  // アイデンティティ（追加）
+  { abbr: "AAD",      en: "Azure Active Directory",              ja: "Azure Active Directory",                keyword: "Entra" },
+  { abbr: "MI",       en: "Managed Identity",                    ja: "マネージドID",                          keyword: "マネージド ID" },
+  // バックアップ・復旧
+  { abbr: null,       en: "Recovery Services Vault",             ja: "Recovery Services コンテナー",           keyword: "Recovery Services コンテナー" },
+  { abbr: null,       en: "Azure Backup",                        ja: "Azure Backup",                          keyword: "バックアップ センター" },
+  { abbr: "ASR",      en: "Azure Site Recovery",                 ja: "Azure Site Recovery",                   keyword: "Site Recovery" },
+  // ネットワーク（追加）
+  { abbr: null,       en: "NAT Gateway",                         ja: "NAT ゲートウェイ",                      keyword: "NAT ゲートウェイ" },
+  { abbr: null,       en: "Public IP Address",                   ja: "パブリック IP アドレス",                 keyword: "パブリック IP アドレス" },
+  { abbr: null,       en: "Network Watcher",                     ja: "Network Watcher",                       keyword: "Network Watcher" },
+  { abbr: "vWAN",     en: "Azure Virtual WAN",                   ja: "Azure Virtual WAN",                     keyword: "Virtual WAN" },
+  // データ・分析
+  { abbr: "ADF",      en: "Azure Data Factory",                  ja: "Azure Data Factory",                    keyword: "データ ファクトリ" },
+  { abbr: null,       en: "Microsoft Purview",                   ja: "Microsoft Purview",                     keyword: "Purview" },
+  { abbr: null,       en: "Azure Synapse Analytics",             ja: "Azure Synapse Analytics",               keyword: "Synapse" },
+  { abbr: null,       en: "Azure Databricks",                    ja: "Azure Databricks",                      keyword: "Databricks" },
+  { abbr: null,       en: "Azure Stream Analytics",              ja: "Azure Stream Analytics",                keyword: "Stream Analytics" },
+  // キャッシュ・メッセージング（追加）
+  { abbr: null,       en: "Azure Cache for Redis",               ja: "Azure Cache for Redis",                 keyword: "Redis" },
+  { abbr: null,       en: "Azure SignalR Service",               ja: "Azure SignalR Service",                  keyword: "SignalR" },
+  { abbr: null,       en: "Notification Hubs",                   ja: "Notification Hubs",                     keyword: "Notification Hubs" },
+  // その他よく使うサービス
+  { abbr: null,       en: "Activity Log",                        ja: "アクティビティ ログ",                   keyword: "アクティビティ ログ" },
+  { abbr: null,       en: "Availability Set",                    ja: "可用性セット",                          keyword: "可用性セット" },
+  { abbr: null,       en: "Azure Arc",                           ja: "Azure Arc",                             keyword: "Arc" },
+  { abbr: null,       en: "Azure Migrate",                       ja: "Azure Migrate",                         keyword: "Azure Migrate" },
 ];
