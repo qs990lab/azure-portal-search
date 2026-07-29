@@ -1,5 +1,42 @@
 # Changelog
 
+## [1.1.0] - 2026-07-10
+
+### 追加
+
+- 対応サービスを追加（62件 → 78件）
+  - Azure Virtual Desktop (AVD)
+  - Azure Managed Grafana
+  - Azure App Testing（旧 Azure Load Testing）
+  - Azure Deployment Environments (ADE)
+  - Azure Service Health（サービス正常性）
+  - Azure Resource Graph エクスプローラー
+  - Azure Batch
+  - Azure CDN（フロント ドアと CDN のプロファイル）
+  - Azure Spot Virtual Machine
+  - Proximity Placement Group（近接通信配置グループ）
+  - Azure IoT Hub
+  - Azure Digital Twins
+  - Azure App Configuration
+  - Azure Image Builder
+  - Azure Disk Encryption
+  - Azure Maintenance Configuration
+  - Azure Private DNS Zone
+- 検索マッチ部分のハイライト表示
+
+### 改善
+
+- 検索ボックスからフォーカスが外れたらヒントパネルを自動非表示
+- ポータル検索キーワードをWeb検索で再検証し修正
+  - CDN → 「フロント ドアと CDN のプロファイル」
+  - Service Health → 「サービス正常性」
+  - Resource Graph → 「Resource Graph エクスプローラー」
+  - Deployment Environments → 「Dev centers」
+
+### 削除
+
+- Azure Spring Apps（2025年3月廃止開始のため除外）
+
 ## [1.0.0] - 2026-05-24（公開リリース）
 
 ### 追加

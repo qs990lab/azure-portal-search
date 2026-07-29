@@ -6,8 +6,9 @@ Azure Portal の検索ボックスで英語・略称を入力すると、日本�
 
 1. [portal.azure.com](https://portal.azure.com) を開く
 2. 上部の検索ボックスに入力（例: `VM`、`virtual machine`、`AKS`）
-3. 右上のフローティングパネルに候補が表示される
+3. 右上のフローティングパネルに候補が表示される（一致部分がハイライト）
 4. クリックで日本語キーワードに置き換えて検索実行
+5. 検索ボックスからフォーカスが外れると自動で非表示
 
 ## インストール
 
@@ -33,11 +34,12 @@ extension/          # Chrome拡張本体
 assets/             # ストア用画像・アイコン素材
 doc/                # 仕様・キーワード定義
 deploy.sh           # zip作成スクリプト
+CHANGELOG.md        # 変更履歴
 ```
 
-## 対応サービス
+## 対応サービス（78件）
 
-`doc/keyword.md` 参照。VM / AKS / VNet / KeyVault / Cosmos DB など主要サービスを網羅。
+`doc/keyword.md` 参照。VM / AKS / VNet / KeyVault / Cosmos DB / AVD / IoT Hub / Managed Grafana など主要サービスを網羅。
 
 ## ライセンス
 

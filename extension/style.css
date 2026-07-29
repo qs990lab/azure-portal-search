@@ -61,3 +61,10 @@
 
 #az-hint.minimized #az-hint-list { display: none; }
 #az-hint.minimized { border-radius: 6px; width: 200px; }
+
+mark.az-hl {
+  background: #fff3cd;
+  color: inherit;
+  padding: 0 1px;
+  border-radius: 2px;
+}

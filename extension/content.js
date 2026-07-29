@@ -43,6 +43,13 @@
     });
   }
 
+  // --- ハイライト ---
+  function highlight(text, query) {
+    if (!query) return text;
+    const escaped = query.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    return text.replace(new RegExp(`(${escaped})`, 'gi'), '<mark class="az-hl">$1</mark>');
+  }
+
   // --- 検索・表示 ---
   function search(q) {
     if (!q) { list.innerHTML = ''; return; }
@@ -56,8 +63,8 @@
     list.innerHTML = results.map((s, i) => `
       <div class="az-hint-item" data-idx="${i}" data-keyword="${s.keyword}">
         <div class="az-hint-item-label">
-          ${s.abbr ? `<span class="az-abbr">${s.abbr}</span> / ` : ''}
-          <span class="az-en">${s.en}</span>
+          ${s.abbr ? `<span class="az-abbr">${highlight(s.abbr, q)}</span> / ` : ''}
+          <span class="az-en">${highlight(s.en, q)}</span>
         </div>
         <div class="az-hint-item-keyword">${s.keyword}</div>
       </div>`).join('');
@@ -92,6 +99,14 @@
     input.addEventListener('focus', () => {
       panel.style.display = '';
       search(input.value);
+    });
+    input.addEventListener('blur', () => {
+      // パネル内クリック時はblurが先に発火するため、少し待ってから非表示判定
+      setTimeout(() => {
+        if (!panel.matches(':hover')) {
+          panel.style.display = 'none';
+        }
+      }, 500);
     });
   }
 
